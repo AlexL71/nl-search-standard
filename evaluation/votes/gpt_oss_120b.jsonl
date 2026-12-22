@@ -1,0 +1,646 @@
+{"task": "title_words", "key": "가상", "verdict": "O"}
+{"task": "title_words", "key": "감성", "verdict": "O"}
+{"task": "title_words", "key": "감시", "verdict": "O"}
+{"task": "title_words", "key": "감정", "verdict": "O"}
+{"task": "title_words", "key": "감지", "verdict": "X"}
+{"task": "title_words", "key": "개인", "verdict": "X"}
+{"task": "title_words", "key": "개체", "verdict": "X"}
+{"task": "title_words", "key": "거대", "verdict": "X"}
+{"task": "title_words", "key": "건강", "verdict": "O"}
+{"task": "title_words", "key": "건설", "verdict": "O"}
+{"task": "title_words", "key": "검사", "verdict": "X"}
+{"task": "title_words", "key": "검색", "verdict": "X"}
+{"task": "title_words", "key": "경계", "verdict": "X"}
+{"task": "title_words", "key": "고객", "verdict": "O"}
+{"task": "title_words", "key": "고도", "verdict": "X"}
+{"task": "title_words", "key": "고장", "verdict": "X"}
+{"task": "title_words", "key": "골격", "verdict": "X"}
+{"task": "title_words", "key": "공공", "verdict": "O"}
+{"task": "title_words", "key": "공정", "verdict": "X"}
+{"task": "title_words", "key": "관계", "verdict": "X"}
+{"task": "title_words", "key": "관광", "verdict": "O"}
+{"task": "title_words", "key": "관점", "verdict": "X"}
+{"task": "title_words", "key": "교과", "verdict": "O"}
+{"task": "title_words", "key": "교육", "verdict": "O"}
+{"task": "title_words", "key": "교정", "verdict": "X"}
+{"task": "title_words", "key": "교통", "verdict": "O"}
+{"task": "title_words", "key": "구어체", "verdict": "O"}
+{"task": "title_words", "key": "구역", "verdict": "X"}
+{"task": "title_words", "key": "국내", "verdict": "X"}
+{"task": "title_words", "key": "규모", "verdict": "X"}
+{"task": "intro_words", "key": "50", "pick": "없음"}
+{"task": "intro_words", "key": "73", "pick": "관심객체"}
+{"task": "intro_words", "key": "87", "pick": "없음"}
+{"task": "intro_words", "key": "104", "pick": "장애자"}
+{"task": "intro_words", "key": "137", "pick": "폐지"}
+{"task": "intro_words", "key": "140", "pick": "고철"}
+{"task": "intro_words", "key": "141", "pick": "폐수"}
+{"task": "intro_words", "key": "151", "pick": "독초"}
+{"task": "intro_words", "key": "171", "pick": "납치"}
+{"task": "intro_words", "key": "177", "pick": "철새"}
+{"task": "intro_words", "key": "184", "pick": "없음"}
+{"task": "intro_words", "key": "185", "pick": "승차"}
+{"task": "intro_words", "key": "199", "pick": "항로"}
+{"task": "intro_words", "key": "242", "pick": "식단"}
+{"task": "intro_words", "key": "471", "pick": "철조망"}
+{"task": "title_words", "key": "규범", "verdict": "X"}
+{"task": "title_words", "key": "글쓰기", "verdict": "O"}
+{"task": "title_words", "key": "기계", "verdict": "X"}
+{"task": "title_words", "key": "노지", "verdict": "X"}
+{"task": "title_words", "key": "논문", "verdict": "O"}
+{"task": "title_words", "key": "농장", "verdict": "O"}
+{"task": "title_words", "key": "다양", "verdict": "X"}
+{"task": "title_words", "key": "단계", "verdict": "X"}
+{"task": "title_words", "key": "대상", "verdict": "X"}
+{"task": "title_words", "key": "대응", "verdict": "X"}
+{"task": "title_words", "key": "도서", "verdict": "O"}
+{"task": "title_words", "key": "도시", "verdict": "O"}
+{"task": "title_words", "key": "도심", "verdict": "O"}
+{"task": "title_words", "key": "독해", "verdict": "O"}
+{"task": "title_words", "key": "동일", "verdict": "X"}
+{"task": "title_words", "key": "동체", "verdict": "X"}
+{"task": "title_words", "key": "동화", "verdict": "X"}
+{"task": "title_words", "key": "드론", "verdict": "O"}
+{"task": "title_words", "key": "딸기", "verdict": "O"}
+{"task": "title_words", "key": "라이브", "verdict": "X"}
+{"task": "title_words", "key": "로그", "verdict": "X"}
+{"task": "title_words", "key": "모국어", "verdict": "O"}
+{"task": "title_words", "key": "모니터링", "verdict": "X"}
+{"task": "title_words", "key": "모달", "verdict": "X"}
+{"task": "title_words", "key": "모델링", "verdict": "X"}
+{"task": "title_words", "key": "모션", "verdict": "O"}
+{"task": "title_words", "key": "문제", "verdict": "X"}
+{"task": "title_words", "key": "문화", "verdict": "O"}
+{"task": "title_words", "key": "물류", "verdict": "O"}
+{"task": "title_words", "key": "물질", "verdict": "X"}
+{"task": "manual_words", "key": "56", "pick": "없음"}
+{"task": "manual_words", "key": "57", "pick": "없음"}
+{"task": "manual_words", "key": "58", "pick": "없음"}
+{"task": "manual_words", "key": "61", "pick": "없음"}
+{"task": "manual_words", "key": "62", "pick": "없음"}
+{"task": "manual_words", "key": "63", "pick": "없음"}
+{"task": "manual_words", "key": "64", "pick": "수퍼마켓"}
+{"task": "manual_words", "key": "70", "pick": "인터렉션"}
+{"task": "manual_words", "key": "71", "pick": "없음"}
+{"task": "manual_words", "key": "73", "pick": "없음"}
+{"task": "manual_words", "key": "88", "pick": "없음"}
+{"task": "manual_words", "key": "90", "pick": "없음"}
+{"task": "manual_words", "key": "92", "pick": "없음"}
+{"task": "manual_words", "key": "93", "pick": "없음"}
+{"task": "manual_words", "key": "97", "pick": "없음"}
+{"task": "written_queries", "key": "648", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71309", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71279", "everyday": "수정", "everyday_fix": "사물 관계가 보이는 사진", "sentence": "수정", "sentence_fix": "사진 속 물건들의 특징과 관계를 파악하고 싶어요"}
+{"task": "written_queries", "key": "166", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "480", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71919", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71827", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71585", "everyday": "수정", "everyday_fix": "여행 경로와 소비", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71815", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71672", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71778", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71830", "everyday": "O", "everyday_fix": "", "sentence": "수정", "sentence_fix": "위암 조직 사진을 보고 질병 종류를 구분하고 싶어요."}
+{"task": "written_queries", "key": "64", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "147", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "209", "everyday": "O", "everyday_fix": "", "sentence": "수정", "sentence_fix": "사람 사진을 입체 캐릭터처럼 바꾸는 프로그램을 만들고 싶어요."}
+{"task": "written_queries", "key": "71417", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71556", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "588", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71592", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71428", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71297", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71730", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "165", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71612", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71517", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71681", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71591", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71945", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71845", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "645", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71354", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71318", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71721", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "162", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "156", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71851", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71698", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71837", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "506", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "124", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71376", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71950", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71792", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "199", "everyday": "수정", "everyday_fix": "배 충돌 방지 시설물 사진", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "463", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71782", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71737", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "596", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "56", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "171", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "63", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "169", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "633", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "187", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "487", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71473", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71495", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71771", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71886", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71946", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71630", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71840", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71649", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "93", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71382", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "235", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71386", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "616", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "647", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71492", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71470", "everyday": "수정", "everyday_fix": "전통 국악 악보와 소리", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71534", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71846", "everyday": "수정", "everyday_fix": "자연 석면 사진", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "540", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "555", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71855", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "144", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "148", "everyday": "수정", "everyday_fix": "밭에 있는 작물 해충 사진", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71411", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "625", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71259", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71262", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71586", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71940", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71548", "everyday": "수정", "everyday_fix": "집안 물건 입체 사진", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71421", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "579", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71540", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "505", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71955", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71679", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71329", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "153", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71613", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71627", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71603", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71363", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "553", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71337", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71584", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71351", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71448", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71446", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "605", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71773", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "104", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71863", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71319", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "556", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71966", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "594", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "572", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71769", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71590", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "651", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71723", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71809", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71930", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71308", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71327", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "81", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71286", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71486", "everyday": "수정", "everyday_fix": "문장 종류 맞추기", "sentence": "수정", "sentence_fix": "글을 읽고 어떤 종류인지 맞히는 프로그램을 만들고 싶어요"}
+{"task": "written_queries", "key": "71403", "everyday": "수정", "everyday_fix": "전차선 파손 사진", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "609", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71419", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71669", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71599", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "635", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "53", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71290", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "615", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71739", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "608", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71753", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "94", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71722", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71789", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "524", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "76", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71416", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71936", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71632", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71682", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "568", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71341", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "591", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71520", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "152", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "written_queries", "key": "71671", "everyday": "O", "everyday_fix": "", "sentence": "O", "sentence_fix": ""}
+{"task": "title_words", "key": "물체", "verdict": "O"}
+{"task": "title_words", "key": "민원", "verdict": "O"}
+{"task": "title_words", "key": "반려견", "verdict": "O"}
+{"task": "title_words", "key": "발생", "verdict": "X"}
+{"task": "title_words", "key": "방송", "verdict": "O"}
+{"task": "title_words", "key": "방언", "verdict": "O"}
+{"task": "title_words", "key": "배송", "verdict": "O"}
+{"task": "title_words", "key": "베이스", "verdict": "X"}
+{"task": "title_words", "key": "병렬", "verdict": "X"}
+{"task": "title_words", "key": "보행", "verdict": "O"}
+{"task": "title_words", "key": "보호", "verdict": "X"}
+{"task": "title_words", "key": "복합", "verdict": "X"}
+{"task": "title_words", "key": "부품", "verdict": "O"}
+{"task": "title_words", "key": "비디오", "verdict": "O"}
+{"task": "title_words", "key": "비전", "verdict": "X"}
+{"task": "title_words", "key": "사고", "verdict": "O"}
+{"task": "title_words", "key": "사람", "verdict": "O"}
+{"task": "title_words", "key": "사용자", "verdict": "X"}
+{"task": "title_words", "key": "사운드", "verdict": "O"}
+{"task": "title_words", "key": "사전", "verdict": "X"}
+{"task": "title_words", "key": "사회", "verdict": "X"}
+{"task": "title_words", "key": "산림", "verdict": "O"}
+{"task": "title_words", "key": "산업", "verdict": "X"}
+{"task": "title_words", "key": "상담", "verdict": "O"}
+{"task": "title_words", "key": "상용", "verdict": "X"}
+{"task": "title_words", "key": "상표", "verdict": "O"}
+{"task": "title_words", "key": "상품", "verdict": "O"}
+{"task": "title_words", "key": "상호", "verdict": "X"}
+{"task": "title_words", "key": "상황", "verdict": "X"}
+{"task": "title_words", "key": "생산", "verdict": "X"}
+{"task": "title_words", "key": "생육", "verdict": "O"}
+{"task": "title_words", "key": "생체", "verdict": "X"}
+{"task": "title_words", "key": "생활", "verdict": "X"}
+{"task": "title_words", "key": "선박", "verdict": "O"}
+{"task": "title_words", "key": "설비", "verdict": "X"}
+{"task": "title_words", "key": "세션", "verdict": "X"}
+{"task": "title_words", "key": "소리", "verdict": "X"}
+{"task": "title_words", "key": "소음", "verdict": "X"}
+{"task": "title_words", "key": "수종", "verdict": "O"}
+{"task": "title_words", "key": "수질", "verdict": "O"}
+{"task": "title_words", "key": "수학", "verdict": "O"}
+{"task": "title_words", "key": "수행", "verdict": "X"}
+{"task": "title_words", "key": "스캐닝", "verdict": "X"}
+{"task": "title_words", "key": "스케치", "verdict": "O"}
+{"task": "title_words", "key": "스토리", "verdict": "O"}
+{"task": "title_words", "key": "스포츠", "verdict": "O"}
+{"task": "title_words", "key": "시각", "verdict": "X"}
+{"task": "title_words", "key": "시나리오", "verdict": "O"}
+{"task": "title_words", "key": "시뮬레이션", "verdict": "X"}
+{"task": "title_words", "key": "시설", "verdict": "X"}
+{"task": "title_words", "key": "시설물", "verdict": "X"}
+{"task": "title_words", "key": "식물", "verdict": "O"}
+{"task": "title_words", "key": "식별", "verdict": "X"}
+{"task": "title_words", "key": "식품", "verdict": "O"}
+{"task": "title_words", "key": "신체", "verdict": "O"}
+{"task": "title_words", "key": "신호", "verdict": "X"}
+{"task": "title_words", "key": "신호등", "verdict": "O"}
+{"task": "title_words", "key": "실내", "verdict": "X"}
+{"task": "title_words", "key": "아동", "verdict": "O"}
+{"task": "title_words", "key": "악천후", "verdict": "O"}
+{"task": "title_words", "key": "안구", "verdict": "O"}
+{"task": "title_words", "key": "야간", "verdict": "X"}
+{"task": "title_words", "key": "양식", "verdict": "X"}
+{"task": "title_words", "key": "양식장", "verdict": "O"}
+{"task": "title_words", "key": "어류", "verdict": "O"}
+{"task": "title_words", "key": "어린이", "verdict": "O"}
+{"task": "title_words", "key": "언어", "verdict": "O"}
+{"task": "title_words", "key": "얼굴", "verdict": "O"}
+{"task": "title_words", "key": "에너지", "verdict": "O"}
+{"task": "title_words", "key": "에셋", "verdict": "X"}
+{"task": "title_words", "key": "여행", "verdict": "O"}
+{"task": "title_words", "key": "열화상", "verdict": "O"}
+{"task": "title_words", "key": "오류", "verdict": "X"}
+{"task": "title_words", "key": "외부", "verdict": "X"}
+{"task": "title_words", "key": "용량", "verdict": "X"}
+{"task": "title_words", "key": "운행", "verdict": "X"}
+{"task": "title_words", "key": "움직임", "verdict": "O"}
+{"task": "title_words", "key": "위반", "verdict": "O"}
+{"task": "title_words", "key": "위성", "verdict": "O"}
+{"task": "title_words", "key": "위험", "verdict": "X"}
+{"task": "title_words", "key": "유형", "verdict": "X"}
+{"task": "title_words", "key": "음식", "verdict": "O"}
+{"task": "title_words", "key": "의료", "verdict": "O"}
+{"task": "title_words", "key": "이상", "verdict": "X"}
+{"task": "title_words", "key": "이용자", "verdict": "X"}
+{"task": "title_words", "key": "인공", "verdict": "X"}
+{"task": "title_words", "key": "인물", "verdict": "O"}
+{"task": "title_words", "key": "인지", "verdict": "X"}
+{"task": "title_words", "key": "인터뷰", "verdict": "O"}
+{"task": "title_words", "key": "인프라", "verdict": "O"}
+{"task": "title_words", "key": "일반", "verdict": "X"}
+{"task": "title_words", "key": "일상", "verdict": "O"}
+{"task": "title_words", "key": "일상생활", "verdict": "O"}
+{"task": "title_words", "key": "자동", "verdict": "X"}
+{"task": "title_words", "key": "자동차", "verdict": "O"}
+{"task": "title_words", "key": "자료", "verdict": "X"}
+{"task": "title_words", "key": "자연", "verdict": "X"}
+{"task": "title_words", "key": "작물", "verdict": "O"}
+{"task": "title_words", "key": "작업", "verdict": "X"}
+{"task": "title_words", "key": "작용", "verdict": "X"}
+{"task": "title_words", "key": "장면", "verdict": "O"}
+{"task": "title_words", "key": "장비", "verdict": "X"}
+{"task": "title_words", "key": "장애물", "verdict": "O"}
+{"task": "title_words", "key": "재해", "verdict": "O"}
+{"task": "title_words", "key": "전기", "verdict": "X"}
+{"task": "title_words", "key": "전력", "verdict": "X"}
+{"task": "title_words", "key": "전문", "verdict": "X"}
+{"task": "title_words", "key": "전술", "verdict": "O"}
+{"task": "title_words", "key": "전용", "verdict": "X"}
+{"task": "title_words", "key": "전통", "verdict": "X"}
+{"task": "title_words", "key": "정밀", "verdict": "X"}
+{"task": "title_words", "key": "제외", "verdict": "X"}
+{"task": "title_words", "key": "제조", "verdict": "O"}
+{"task": "title_words", "key": "조작", "verdict": "O"}
+{"task": "title_words", "key": "종자", "verdict": "O"}
+{"task": "title_words", "key": "종합", "verdict": "X"}
+{"task": "title_words", "key": "주간", "verdict": "X"}
+{"task": "title_words", "key": "주요", "verdict": "X"}
+{"task": "title_words", "key": "주제", "verdict": "X"}
+{"task": "title_words", "key": "주차", "verdict": "O"}
+{"task": "title_words", "key": "지도", "verdict": "O"}
+{"task": "title_words", "key": "지식", "verdict": "X"}
+{"task": "title_words", "key": "질병", "verdict": "O"}
+{"task": "title_words", "key": "질환", "verdict": "O"}
+{"task": "title_words", "key": "차원", "verdict": "X"}
+{"task": "title_words", "key": "청소년", "verdict": "O"}
+{"task": "title_words", "key": "촬영", "verdict": "X"}
+{"task": "title_words", "key": "추적", "verdict": "X"}
+{"task": "title_words", "key": "축구", "verdict": "O"}
+{"task": "title_words", "key": "카메라", "verdict": "X"}
+{"task": "title_words", "key": "콜센터", "verdict": "O"}
+{"task": "title_words", "key": "탄소", "verdict": "O"}
+{"task": "title_words", "key": "탐사", "verdict": "X"}
+{"task": "title_words", "key": "특성", "verdict": "X"}
+{"task": "title_words", "key": "특허", "verdict": "O"}
+{"task": "title_words", "key": "특화", "verdict": "X"}
+{"task": "title_words", "key": "판단", "verdict": "X"}
+{"task": "title_words", "key": "패션", "verdict": "O"}
+{"task": "title_words", "key": "폐기물", "verdict": "O"}
+{"task": "title_words", "key": "포즈", "verdict": "O"}
+{"task": "title_words", "key": "피복", "verdict": "X"}
+{"task": "title_words", "key": "피부", "verdict": "O"}
+{"task": "title_words", "key": "하천", "verdict": "O"}
+{"task": "title_words", "key": "한글", "verdict": "O"}
+{"task": "title_words", "key": "한우", "verdict": "O"}
+{"task": "title_words", "key": "항공", "verdict": "X"}
+{"task": "title_words", "key": "해상도", "verdict": "X"}
+{"task": "title_words", "key": "해양", "verdict": "O"}
+{"task": "title_words", "key": "현장", "verdict": "X"}
+{"task": "title_words", "key": "형상", "verdict": "X"}
+{"task": "title_words", "key": "화재", "verdict": "O"}
+{"task": "title_words", "key": "화학", "verdict": "O"}
+{"task": "manual_words", "key": "101", "pick": "없음"}
+{"task": "manual_words", "key": "117", "pick": "없음"}
+{"task": "manual_words", "key": "123", "pick": "없음"}
+{"task": "manual_words", "key": "126", "pick": "없음"}
+{"task": "manual_words", "key": "145", "pick": "없음"}
+{"task": "manual_words", "key": "151", "pick": "감초"}
+{"task": "manual_words", "key": "155", "pick": "없음"}
+{"task": "manual_words", "key": "156", "pick": "없음"}
+{"task": "manual_words", "key": "157", "pick": "없음"}
+{"task": "manual_words", "key": "165", "pick": "없음"}
+{"task": "manual_words", "key": "166", "pick": "없음"}
+{"task": "manual_words", "key": "171", "pick": "던지기"}
+{"task": "manual_words", "key": "174", "pick": "기물"}
+{"task": "manual_words", "key": "189", "pick": "없음"}
+{"task": "manual_words", "key": "190", "pick": "없음"}
+{"task": "manual_words", "key": "208", "pick": "전공의"}
+{"task": "manual_words", "key": "209", "pick": "없음"}
+{"task": "manual_words", "key": "216", "pick": "없음"}
+{"task": "manual_words", "key": "233", "pick": "반입"}
+{"task": "manual_words", "key": "235", "pick": "실화상"}
+{"task": "manual_words", "key": "236", "pick": "없음"}
+{"task": "manual_words", "key": "239", "pick": "없음"}
+{"task": "manual_words", "key": "241", "pick": "버드뷰"}
+{"task": "manual_words", "key": "467", "pick": "없음"}
+{"task": "manual_words", "key": "500", "pick": "없음"}
+{"task": "manual_words", "key": "505", "pick": "없음"}
+{"task": "manual_words", "key": "519", "pick": "없음"}
+{"task": "manual_words", "key": "527", "pick": "없음"}
+{"task": "manual_words", "key": "534", "pick": "없음"}
+{"task": "manual_words", "key": "535", "pick": "없음"}
+{"task": "manual_words", "key": "541", "pick": "없음"}
+{"task": "manual_words", "key": "557", "pick": "없음"}
+{"task": "manual_words", "key": "561", "pick": "없음"}
+{"task": "manual_words", "key": "563", "pick": "도매업"}
+{"task": "manual_words", "key": "567", "pick": "없음"}
+{"task": "manual_words", "key": "569", "pick": "없음"}
+{"task": "manual_words", "key": "570", "pick": "없음"}
+{"task": "manual_words", "key": "612", "pick": "없음"}
+{"task": "manual_words", "key": "615", "pick": "없음"}
+{"task": "manual_words", "key": "616", "pick": "없음"}
+{"task": "manual_words", "key": "618", "pick": "인물화"}
+{"task": "manual_words", "key": "624", "pick": "유행어"}
+{"task": "manual_words", "key": "625", "pick": "없음"}
+{"task": "manual_words", "key": "632", "pick": "없음"}
+{"task": "manual_words", "key": "635", "pick": "반점"}
+{"task": "manual_words", "key": "640", "pick": "없음"}
+{"task": "manual_words", "key": "646", "pick": "없음"}
+{"task": "manual_words", "key": "651", "pick": "없음"}
+{"task": "manual_words", "key": "71258", "pick": "없음"}
+{"task": "manual_words", "key": "71302", "pick": "없음"}
+{"task": "manual_words", "key": "71304", "pick": "없음"}
+{"task": "manual_words", "key": "71305", "pick": "없음"}
+{"task": "manual_words", "key": "71307", "pick": "없음"}
+{"task": "manual_words", "key": "71308", "pick": "없음"}
+{"task": "manual_words", "key": "71312", "pick": "없음"}
+{"task": "manual_words", "key": "71315", "pick": "없음"}
+{"task": "manual_words", "key": "71320", "pick": "없음"}
+{"task": "manual_words", "key": "71349", "pick": "없음"}
+{"task": "manual_words", "key": "71370", "pick": "없음"}
+{"task": "manual_words", "key": "71389", "pick": "없음"}
+{"task": "manual_words", "key": "71390", "pick": "없음"}
+{"task": "manual_words", "key": "71403", "pick": "없음"}
+{"task": "manual_words", "key": "71418", "pick": "없음"}
+{"task": "manual_words", "key": "71431", "pick": "없음"}
+{"task": "manual_words", "key": "71454", "pick": "없음"}
+{"task": "manual_words", "key": "71460", "pick": "없음"}
+{"task": "manual_words", "key": "71470", "pick": "음표"}
+{"task": "manual_words", "key": "71478", "pick": "없음"}
+{"task": "manual_words", "key": "71481", "pick": "없음"}
+{"task": "manual_words", "key": "71520", "pick": "없음"}
+{"task": "manual_words", "key": "71533", "pick": "없음"}
+{"task": "manual_words", "key": "71566", "pick": "없음"}
+{"task": "manual_words", "key": "71573", "pick": "없음"}
+{"task": "manual_words", "key": "71576", "pick": "없음"}
+{"task": "manual_words", "key": "71610", "pick": "없음"}
+{"task": "manual_words", "key": "71628", "pick": "없음"}
+{"task": "manual_words", "key": "71629", "pick": "없음"}
+{"task": "manual_words", "key": "71667", "pick": "양봉"}
+{"task": "manual_words", "key": "71686", "pick": "없음"}
+{"task": "manual_words", "key": "71690", "pick": "없음"}
+{"task": "manual_words", "key": "71697", "pick": "없음"}
+{"task": "manual_words", "key": "71700", "pick": "없음"}
+{"task": "manual_words", "key": "71702", "pick": "없음"}
+{"task": "manual_words", "key": "71716", "pick": "없음"}
+{"task": "manual_words", "key": "71737", "pick": "없음"}
+{"task": "manual_words", "key": "71742", "pick": "없음"}
+{"task": "manual_words", "key": "71753", "pick": "없음"}
+{"task": "manual_words", "key": "71758", "pick": "없음"}
+{"task": "manual_words", "key": "71759", "pick": "없음"}
+{"task": "manual_words", "key": "71760", "pick": "없음"}
+{"task": "manual_words", "key": "71784", "pick": "사망자"}
+{"task": "manual_words", "key": "71789", "pick": "없음"}
+{"task": "manual_words", "key": "71790", "pick": "없음"}
+{"task": "manual_words", "key": "71796", "pick": "없음"}
+{"task": "manual_words", "key": "71830", "pick": "없음"}
+{"task": "manual_words", "key": "71831", "pick": "없음"}
+{"task": "manual_words", "key": "71855", "pick": "없음"}
+{"task": "manual_words", "key": "71856", "pick": "없음"}
+{"task": "manual_words", "key": "71858", "pick": "없음"}
+{"task": "manual_words", "key": "71878", "pick": "탈구"}
+{"task": "manual_words", "key": "71917", "pick": "없음"}
+{"task": "manual_words", "key": "71924", "pick": "없음"}
+{"task": "manual_words", "key": "71937", "pick": "없음"}
+{"task": "manual_words", "key": "71957", "pick": "없음"}
+{"task": "manual_words", "key": "71964", "pick": "없음"}
+{"task": "intro_words", "key": "475", "pick": "지층"}
+{"task": "intro_words", "key": "478", "pick": "폭염"}
+{"task": "intro_words", "key": "480", "pick": "양송이"}
+{"task": "intro_words", "key": "484", "pick": "한자어"}
+{"task": "intro_words", "key": "490", "pick": "시나노골드"}
+{"task": "intro_words", "key": "491", "pick": "적발"}
+{"task": "intro_words", "key": "495", "pick": "없음"}
+{"task": "intro_words", "key": "496", "pick": "없음"}
+{"task": "intro_words", "key": "514", "pick": "변전소"}
+{"task": "intro_words", "key": "520", "pick": "육종"}
+{"task": "intro_words", "key": "524", "pick": "다분광"}
+{"task": "intro_words", "key": "525", "pick": "작물보호제"}
+{"task": "intro_words", "key": "526", "pick": "농작지"}
+{"task": "intro_words", "key": "554", "pick": "라디에이터"}
+{"task": "intro_words", "key": "562", "pick": "반려묘"}
+{"task": "intro_words", "key": "574", "pick": "없음"}
+{"task": "intro_words", "key": "577", "pick": "일간지"}
+{"task": "intro_words", "key": "608", "pick": "없음"}
+{"task": "intro_words", "key": "620", "pick": "확진자"}
+{"task": "intro_words", "key": "621", "pick": "월령"}
+{"task": "intro_words", "key": "622", "pick": "돈방별"}
+{"task": "intro_words", "key": "634", "pick": "주산"}
+{"task": "intro_words", "key": "645", "pick": "멧돼지"}
+{"task": "intro_words", "key": "647", "pick": "이륙"}
+{"task": "intro_words", "key": "71264", "pick": "플랑크톤"}
+{"task": "intro_words", "key": "71290", "pick": "변리사"}
+{"task": "intro_words", "key": "71293", "pick": "고철"}
+{"task": "intro_words", "key": "71297", "pick": "해수욕장"}
+{"task": "intro_words", "key": "71299", "pick": "창원특례시"}
+{"task": "intro_words", "key": "71301", "pick": "선적"}
+{"task": "intro_words", "key": "71307", "pick": "필압"}
+{"task": "intro_words", "key": "71308", "pick": "없음"}
+{"task": "intro_words", "key": "71315", "pick": "컴비네이션"}
+{"task": "intro_words", "key": "71316", "pick": "아미노산"}
+{"task": "intro_words", "key": "71317", "pick": "교범"}
+{"task": "intro_words", "key": "71319", "pick": "내공"}
+{"task": "intro_words", "key": "71325", "pick": "꽃게"}
+{"task": "intro_words", "key": "71328", "pick": "소라"}
+{"task": "intro_words", "key": "71332", "pick": "없음"}
+{"task": "intro_words", "key": "71342", "pick": "수꽃"}
+{"task": "intro_words", "key": "71347", "pick": "감속기"}
+{"task": "intro_words", "key": "71348", "pick": "일조량"}
+{"task": "intro_words", "key": "71354", "pick": "신디사이저"}
+{"task": "intro_words", "key": "71363", "pick": "벌목"}
+{"task": "intro_words", "key": "71369", "pick": "신약"}
+{"task": "intro_words", "key": "71375", "pick": "부착규"}
+{"task": "intro_words", "key": "71377", "pick": "방범"}
+{"task": "intro_words", "key": "71383", "pick": "목표물"}
+{"task": "intro_words", "key": "71390", "pick": "지층"}
+{"task": "intro_words", "key": "71408", "pick": "돈사"}
+{"task": "intro_words", "key": "71420", "pick": "지하도"}
+{"task": "intro_words", "key": "71421", "pick": "태만"}
+{"task": "intro_words", "key": "71424", "pick": "리타겟팅"}
+{"task": "intro_words", "key": "71431", "pick": "응집"}
+{"task": "intro_words", "key": "71442", "pick": "반입"}
+{"task": "intro_words", "key": "71449", "pick": "인벤토리"}
+{"task": "intro_words", "key": "71460", "pick": "없음"}
+{"task": "intro_words", "key": "71472", "pick": "가연물"}
+{"task": "intro_words", "key": "71481", "pick": "좌담회"}
+{"task": "intro_words", "key": "71483", "pick": "도열병"}
+{"task": "intro_words", "key": "71494", "pick": "없음"}
+{"task": "intro_words", "key": "71504", "pick": "신선도"}
+{"task": "intro_words", "key": "71511", "pick": "새순"}
+{"task": "intro_words", "key": "71512", "pick": "없음"}
+{"task": "intro_words", "key": "71517", "pick": "사멸"}
+{"task": "intro_words", "key": "71518", "pick": "기질"}
+{"task": "intro_words", "key": "71520", "pick": "없음"}
+{"task": "intro_words", "key": "71532", "pick": "없음"}
+{"task": "intro_words", "key": "71537", "pick": "없음"}
+{"task": "intro_words", "key": "71541", "pick": "체지방"}
+{"task": "intro_words", "key": "71544", "pick": "표절"}
+{"task": "intro_words", "key": "71555", "pick": "없음"}
+{"task": "intro_words", "key": "71557", "pick": "아나운서"}
+{"task": "intro_words", "key": "71558", "pick": "사멸"}
+{"task": "intro_words", "key": "71562", "pick": "모티프"}
+{"task": "intro_words", "key": "71564", "pick": "퀴진"}
+{"task": "intro_words", "key": "71568", "pick": "없음"}
+{"task": "intro_words", "key": "71596", "pick": "없음"}
+{"task": "intro_words", "key": "71634", "pick": "없음"}
+{"task": "intro_words", "key": "71635", "pick": "없음"}
+{"task": "intro_words", "key": "71642", "pick": "없음"}
+{"task": "intro_words", "key": "71673", "pick": "플랑크톤"}
+{"task": "intro_words", "key": "71676", "pick": "옹벽"}
+{"task": "intro_words", "key": "71692", "pick": "없음"}
+{"task": "intro_words", "key": "71703", "pick": "자서전"}
+{"task": "intro_words", "key": "71705", "pick": "베란다"}
+{"task": "intro_words", "key": "71707", "pick": "파행"}
+{"task": "intro_words", "key": "71710", "pick": "산림지"}
+{"task": "intro_words", "key": "71712", "pick": "없음"}
+{"task": "intro_words", "key": "71713", "pick": "낱개"}
+{"task": "intro_words", "key": "71716", "pick": "답안"}
+{"task": "intro_words", "key": "71717", "pick": "개그"}
+{"task": "intro_words", "key": "71719", "pick": "없음"}
+{"task": "intro_words", "key": "71725", "pick": "시간표"}
+{"task": "intro_words", "key": "71726", "pick": "스트라이크"}
+{"task": "intro_words", "key": "71733", "pick": "장신구"}
+{"task": "intro_words", "key": "71734", "pick": "없음"}
+{"task": "intro_words", "key": "71746", "pick": "없음"}
+{"task": "intro_words", "key": "71753", "pick": "절리"}
+{"task": "intro_words", "key": "71754", "pick": "연근해"}
+{"task": "intro_words", "key": "71757", "pick": "없음"}
+{"task": "intro_words", "key": "71767", "pick": "없음"}
+{"task": "intro_words", "key": "71772", "pick": "없음"}
+{"task": "intro_words", "key": "71774", "pick": "백태"}
+{"task": "intro_words", "key": "71781", "pick": "없음"}
+{"task": "intro_words", "key": "71786", "pick": "지방도"}
+{"task": "intro_words", "key": "71788", "pick": "루머"}
+{"task": "intro_words", "key": "71789", "pick": "일본인"}
+{"task": "intro_words", "key": "71804", "pick": "갈수기"}
+{"task": "intro_words", "key": "71809", "pick": "없음"}
+{"task": "intro_words", "key": "71825", "pick": "촉각"}
+{"task": "intro_words", "key": "71830", "pick": "위염"}
+{"task": "intro_words", "key": "71832", "pick": "환각"}
+{"task": "intro_words", "key": "71836", "pick": "모티프"}
+{"task": "intro_words", "key": "71841", "pick": "없음"}
+{"task": "intro_words", "key": "71843", "pick": "심결문"}
+{"task": "intro_words", "key": "71845", "pick": "표절"}
+{"task": "intro_words", "key": "71846", "pick": "없음"}
+{"task": "intro_words", "key": "71847", "pick": "없음"}
+{"task": "intro_words", "key": "71848", "pick": "없음"}
+{"task": "intro_words", "key": "71855", "pick": "참고서"}
+{"task": "intro_words", "key": "71861", "pick": "출고"}
+{"task": "intro_words", "key": "71863", "pick": "없음"}
+{"task": "intro_words", "key": "71874", "pick": "없음"}
+{"task": "intro_words", "key": "71878", "pick": "파행"}
+{"task": "intro_words", "key": "71886", "pick": "관리법"}
+{"task": "intro_words", "key": "71887", "pick": "자두"}
+{"task": "intro_words", "key": "71889", "pick": "없음"}
+{"task": "intro_words", "key": "71918", "pick": "리튬"}
+{"task": "intro_words", "key": "71920", "pick": "없음"}
+{"task": "intro_words", "key": "71923", "pick": "라미네이트"}
+{"task": "intro_words", "key": "71935", "pick": "수신호"}
+{"task": "intro_words", "key": "71937", "pick": "머신텐딩"}
+{"task": "intro_words", "key": "71966", "pick": "관절염"}
+{"task": "revised_queries", "key": "71279|everyday", "pick": "사진 속 사물 관계"}
+{"task": "revised_queries", "key": "71279|sentence", "pick": "사진 속 물건들의 특징과 관계를 파악하고 싶어요"}
+{"task": "revised_queries", "key": "71585|everyday", "pick": "국내 여행 경로와 소비"}
+{"task": "revised_queries", "key": "71830|sentence", "pick": "위암 조직 사진을 보고 암 종류를 구분하는 프로그램을 만들고 싶어요."}
+{"task": "revised_queries", "key": "209|everyday", "pick": "사람 전신 자세 3D"}
+{"task": "revised_queries", "key": "209|sentence", "pick": "사람 사진을 3D 입체 캐릭터로 바꿔주는 프로그램을 만들고 싶어요."}
+{"task": "revised_queries", "key": "71318|everyday", "pick": "국내 나무 3D 데이터"}
+{"task": "revised_queries", "key": "71721|everyday", "pick": "한국 문화재 3D 입체 그래픽"}
+{"task": "revised_queries", "key": "71950|everyday", "pick": "업사이클링 분류 이유"}
+{"task": "revised_queries", "key": "199|everyday", "pick": "배 충돌 방지 시설물 사진"}
+{"task": "revised_queries", "key": "71473|everyday", "pick": "전통 발효식품 발효 단계 사진"}
+{"task": "revised_queries", "key": "71473|sentence", "pick": "전통 발효식품 사진을 보고 발효 단계를 알아내고 싶어요."}
+{"task": "revised_queries", "key": "71946|everyday", "pick": "화질 개선 영상과 설명"}
+{"task": "revised_queries", "key": "71470|everyday", "pick": "전통 국악 악보와 소리"}
+{"task": "revised_queries", "key": "71262|everyday", "pick": "식품 영한 중한 번역"}

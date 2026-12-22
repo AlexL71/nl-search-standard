@@ -1,0 +1,41 @@
+# Settings of the processing stage (requirement P4: choose on development queries, then publish).
+# Paths are relative to the repository root.
+
+paths:
+  records: data/records            # one metadata record per dataset (JSON, see metadata/schema.json)
+  sources: data/sources            # one source text file per dataset (JSON: title, tags, page sections, manual)
+  index: data/index
+  embedding_cache: data/embedding_cache.sqlite
+
+chunk:
+  target_chars: 1200               # a chunk is closed once it reaches this size
+  max_chars: 2000                  # hard limit; longer tables are split by rows with the header row repeated
+  min_chars: 80                    # smaller leftovers are merged into the previous chunk
+  overlap_lines: 1                 # lines repeated at the start of the next chunk (not for tables)
+  skip_sections: [교육활용 동영상, 데이터 활용 동영상, 저작도구]     # page sections without search value
+
+embedding:                         # search_model/embed.py is the only place that knows the provider (P5)
+  model: gemini-embedding-001
+  output_dim: 768
+  batch_size: 50                   # texts per API request
+  api_key_env: GEMINI_API_KEY      # read from the environment or .env, never printed
+  timeout_s: 60
+  max_retries: 5                   # on HTTP 429 / 5xx and network errors, with exponential backoff
+  backoff_base_s: 2.0
+  backoff_max_s: 60.0
+  min_interval_s: 0.5              # minimum gap between two API calls
+
+keyword:                           # words that state a wish, not a subject; dropped from texts and queries
+  stopwords_en: [i, me, my, we, you, a, an, the, and, or, of, to, in, on, for, with, about, from, is, are, am,
+                 be, it, this, that, some, any, like, want, wanna, would, need, love, interested, work, working,
+                 use, using, make, build, do, can, could, something, things, thing, data, dataset, datasets]
+  stopwords_ko: [좋아하, 싶, 하, 되, 있, 없, 만들, 원하, 관심, 것, 수, 거, 데이터, 데이터셋]
+  fold_plural_en: true             # "images" -> "image"
+
+fusion:                            # score of a dataset = sum of weight / (k + rank) over the four ranked lists
+  k: 20
+  candidates: 100                  # hits taken from each list
+  top_k: 10                        # datasets returned
+  vector_weight: 1.0
+  keyword_weight: 0.3              # queries with two or more words
+  keyword_weight_single_word: 1.0  # queries with one word

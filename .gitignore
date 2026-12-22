@@ -1,0 +1,9 @@
+# secrets and environment
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+
+# portal texts and everything built from them: AI Hub's terms do not allow redistribution
+data/
+evaluation/results/my_rankings*

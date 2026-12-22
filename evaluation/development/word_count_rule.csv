@@ -1,0 +1,121 @@
+type,query,expected_id
+manual_word,카디건,71648
+manual_word,적성,71618
+manual_word,양념,74
+manual_word,반주,71767
+manual_word,커터,71820
+manual_word,프리토킹,130
+manual_word,갓길,628
+manual_word,냉방,71359
+manual_word,큐시드정,576
+manual_word,고독사,71803
+manual_word,미적분,133
+manual_word,영양소,71564
+manual_word,골대,71435
+manual_word,원상회복,580
+manual_word,측정소,141
+manual_word,전골,71553
+manual_word,눈꺼풀,173
+manual_word,투수,71726
+manual_word,피습,170
+manual_word,환급금,71938
+manual_word,어획량,71754
+manual_word,해답,71718
+manual_word,니켈,71869
+manual_word,시술,71756
+manual_word,상수도관,138
+manual_word,통역사,103
+manual_word,영양사,71565
+manual_word,사육수조,71321
+manual_word,뺑소니,71958
+manual_word,성체,71673
+manual_word,추돌,597
+manual_word,육종,71829
+manual_word,보이스피싱,110
+manual_word,예고편,60
+manual_word,의회,71748
+manual_word,협심증,71762
+manual_word,해서체,234
+manual_word,냉해,71523
+manual_word,체불,71620
+manual_word,원고지,71818
+intro_word,경계석,557
+intro_word,보행로,513
+intro_word,측색값,71963
+intro_word,위법,580
+intro_word,복사휘도,71708
+intro_word,수돗물,71352
+intro_word,창의력,71818
+intro_word,최신지견,71875
+intro_word,침윤암,71831
+intro_word,질환자,71806
+intro_word,백합,71500
+intro_word,에어피팅,71927
+intro_word,시가지,71805
+intro_word,재무제표,71922
+intro_word,역병,71451
+intro_word,운반선,71690
+intro_word,의안,71794
+intro_word,벌통,71667
+intro_word,다이어그램,71812
+intro_word,꿀벌,71488
+intro_word,스탯,71482
+intro_word,트로트,465
+intro_word,해군,71828
+intro_word,돈사,71763
+intro_word,쿼티,71560
+intro_word,옷차림,84
+intro_word,백견,71525
+intro_word,모재,71939
+intro_word,충치,71688
+intro_word,몰입도,71715
+intro_word,중구,71793
+intro_word,어병,154
+intro_word,감응,71572
+intro_word,변리사,563
+intro_word,접근로,71573
+intro_word,탐방로,71600
+intro_word,의회,464
+intro_word,용융,71476
+intro_word,피검자,71791
+intro_word,초중고,71300
+everyday,철학 역사 글 외국어로 번역,71498
+everyday,한국인 중국어 일본어 발음 녹음,71464
+everyday,기분 드러난 얼굴 사진,82
+everyday,고장 난 배터리 사진,71687
+everyday,로봇이 돌아다닐 집 안 구조,71741
+everyday,초중학생 수학 실력 평가,133
+everyday,제주도 밭 하늘에서 찍은 사진,634
+everyday,옛날 책 한자 글자,71294
+everyday,한국 사람 몸 자세 사진,71704
+everyday,평소 말투 중국어 일본어 번역,546
+everyday,귤밭 포도밭 다니는 로봇,71697
+everyday,열 감지 카메라 운전 영상,71691
+everyday,장어 키우는 수조 기록,640
+everyday,하늘에서 본 채소 자라는 모습,157
+everyday,손 그림으로 3D 모형 찾기,71414
+everyday,소방관 훈련 동작 3D,71317
+everyday,잡음 섞인 전화 통화 녹음,571
+everyday,밤에 시내 운전 영상,71580
+everyday,전자제품 인증 심사 질문 답변,71889
+everyday,위에서 찍은 교차로 차 사진,182
+everyday,신호등 바뀌는 시간 차 흐름,71572
+everyday,수학 문제와 풀이,71718
+everyday,여행지 사진 보고 묻고 답하기,71607
+everyday,물건 3D 모형 여러 각도,71412
+everyday,아산 강가 땅 무단 사용,71387
+everyday,논밭 축사 강 오염 사진,71766
+everyday,기분 따라 다른 말투 목소리,71349
+everyday,옛날 유물 건물 3D 모형,71353
+everyday,우리나라 산나물 약초 사진,519
+everyday,덫에 잡힌 벌레 사진,71527
+everyday,방송 화면 얼굴 로고 가리기,71959
+everyday,일본어로 옮긴 한국 기사,127
+everyday,배드민턴 시합 동영상,71611
+everyday,회사 규칙 지키기 문서,71807
+everyday,소 살찐 정도 등급,559
+everyday,나라 기록 문서 글 모음,71788
+everyday,군부대 감시 카메라 사진,71858
+everyday,세제 성분 몸에 해로운지,71916
+everyday,걸으면서 찍은 길 영상,159
+everyday,꽃게 새끼 키우기 사진,71325

@@ -1,0 +1,32 @@
+# Data types and AI tasks (표 1 "데이터 유형", "인공지능 태스크"). An LLM may choose only from this list.
+
+modalities: [image, video, text, audio, 3d, sensor, tabular]
+
+tasks:
+  image_classification: {ko: "사진 속 대상이 무엇인지 분류하기", en: "Tell what is in a picture"}
+  object_detection: {ko: "사진에서 물체 위치를 찾아 상자로 표시하기", en: "Find and box things in a picture"}
+  segmentation: {ko: "사진에서 물체 영역을 정확히 칠하기", en: "Outline the exact area of things in a picture"}
+  keypoint_pose: {ko: "몸·물체의 주요 점(자세) 찾기", en: "Find body or object key points (pose)"}
+  ocr: {ko: "이미지 속 글자 읽기", en: "Read text in images"}
+  image_captioning: {ko: "사진을 문장으로 설명하기", en: "Describe a picture in words"}
+  visual_qa: {ko: "사진·영상에 대한 질문에 답하기", en: "Answer questions about a picture or video"}
+  image_generation: {ko: "이미지 만들기·바꾸기", en: "Create or change images"}
+  action_recognition: {ko: "영상 속 행동·사건 알아보기", en: "Recognise actions or events in video"}
+  object_tracking: {ko: "영상에서 움직이는 대상 따라가기", en: "Follow moving things across video frames"}
+  3d_reconstruction: {ko: "3D 형태·공간 만들기", en: "Build 3D shapes or scenes"}
+  depth_estimation: {ko: "거리·깊이 추정하기", en: "Estimate distance and depth"}
+  speech_recognition: {ko: "말소리를 글자로 바꾸기", en: "Turn speech into text"}
+  speech_synthesis: {ko: "글자를 말소리로 바꾸기", en: "Turn text into speech"}
+  audio_classification: {ko: "소리·화자·감정 알아보기", en: "Recognise sounds, speakers or emotions in audio"}
+  text_classification: {ko: "글을 종류별로 분류하기", en: "Sort texts into categories"}
+  sentiment_emotion: {ko: "감정·의견 알아보기", en: "Detect feelings or opinions"}
+  information_extraction: {ko: "글에서 이름·사실·항목 뽑기", en: "Pull out names, facts and fields from text"}
+  question_answering: {ko: "문서를 읽고 질문에 답하기", en: "Answer questions from documents"}
+  summarization: {ko: "긴 글 요약하기", en: "Make long text short"}
+  translation: {ko: "언어 번역하기", en: "Translate between languages"}
+  dialogue: {ko: "챗봇·대화 만들기", en: "Chatbots and conversation"}
+  text_generation: {ko: "글 쓰기·고치기", en: "Write or correct text"}
+  retrieval_recommendation: {ko: "검색·추천하기", en: "Search and recommend"}
+  forecasting: {ko: "과거 기록으로 미래 값 예측하기", en: "Predict future values from past data"}
+  anomaly_detection: {ko: "이상·불량 찾기", en: "Find unusual cases or defects"}
+  tabular_prediction: {ko: "표 데이터로 예측하기", en: "Predict from table data"}

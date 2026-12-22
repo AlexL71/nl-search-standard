@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Metadata record of one dataset",
+  "description": "Items of the metadata stage (표 1 of the paper). x-guideline: item of the Korean guideline for AI-friendly public data; x-method: extracted = copied from the source by a script, generated = written by an LLM from the source, selected = chosen by an LLM from config/subjects.yaml or config/tasks.yaml.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["dataset_id", "title_ko", "title_en", "description_ko", "description_en", "sample_ko", "keywords_ko", "keywords_en",
+               "modalities", "subjects", "tasks", "free_topics", "class_examples", "label_types", "file_formats", "cautions", "uncertainty",
+               "year", "publisher", "size_gb", "landing_page"],
+  "properties": {
+    "dataset_id": {"type": "string", "x-guideline": "고유식별자 (dct:identifier)", "x-method": "extracted"},
+    "title_ko": {"type": "string", "x-guideline": "데이터명 (dct:title)", "x-method": "extracted"},
+    "title_en": {"type": "string", "x-guideline": "데이터명 (dct:title)", "x-method": "generated"},
+    "description_ko": {"type": "string", "x-guideline": "데이터 설명 (dct:description)", "x-method": "generated"},
+    "description_en": {"type": "string", "x-guideline": "데이터 설명 (dct:description)", "x-method": "generated"},
+    "sample_ko": {"type": "string", "description": "What one sample consists of", "x-guideline": "데이터 설명 (dct:description)", "x-method": "generated"},
+    "keywords_ko": {"type": "array", "items": {"type": "string"}, "minItems": 1, "x-guideline": "키워드 (dcat:keyword)", "x-method": "generated"},
+    "keywords_en": {"type": "array", "items": {"type": "string"}, "minItems": 1, "x-guideline": "키워드 (dcat:keyword)", "x-method": "generated"},
+    "modalities": {"type": "array", "items": {"enum": ["image", "video", "text", "audio", "3d", "sensor", "tabular"]}, "minItems": 1, "x-guideline": "데이터셋 유형 (dcat:mediaType)", "x-method": "selected"},
+    "subjects": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 3, "description": "Keys of config/subjects.yaml, main subject first", "x-guideline": "업무/주제분류체계 (dcat:theme)", "x-method": "selected"},
+    "tasks": {"type": "array", "items": {"type": "string"}, "minItems": 1, "description": "Keys of config/tasks.yaml", "x-guideline": "지원 태스크", "x-method": "selected"},
+    "free_topics": {"type": "array", "description": "Short topic names in the LLM's own words, part of the search text", "items": {"type": "object", "required": ["ko", "en"], "properties": {"ko": {"type": "string"}, "en": {"type": "string"}}}, "x-guideline": "키워드 (dcat:keyword)", "x-method": "generated"},
+    "class_examples": {"type": "array", "items": {"type": "string"}, "x-guideline": "검색용 확장 항목", "x-method": "generated"},
+    "label_types": {"type": "array", "items": {"type": "string"}, "x-guideline": "검색용 확장 항목", "x-method": "generated"},
+    "file_formats": {"type": "array", "items": {"type": "string"}, "x-guideline": "데이터셋 유형 (dcat:mediaType)", "x-method": "extracted"},
+    "cautions": {"type": "array", "items": {"type": "string"}, "x-guideline": "데이터 한계 (rai:knownLimitations)", "x-method": "generated"},
+    "uncertainty": {"type": "array", "items": {"type": "string"}, "description": "Values that differ between sources or could not be confirmed (requirement M3)", "x-guideline": "데이터 한계 (rai:knownLimitations)", "x-method": "generated"},
+    "year": {"type": "string", "x-guideline": "등록일시 (dct:issued)", "x-method": "extracted"},
+    "publisher": {"type": "string", "x-guideline": "제공기관 (dct:publisher)", "x-method": "extracted"},
+    "size_gb": {"type": ["number", "null"], "x-guideline": "데이터용량 (dcat:byteSize)", "x-method": "extracted"},
+    "landing_page": {"type": "string", "x-guideline": "제공시스템 (dcat:landingPage)", "x-method": "extracted"}
+  }
+}

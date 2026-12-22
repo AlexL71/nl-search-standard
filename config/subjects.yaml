@@ -1,0 +1,57 @@
+# Subjects (표 1 "주제"): the part of the world a dataset is about, never an AI method. 1 to 3 per dataset, the first is
+# the main one. "general_ai" only when no subject fits. An LLM may choose only from this list.
+
+subjects:
+  medical: {ko: "의료·질병 진단", en: "Medicine and diagnosis"}
+  health_care: {ko: "건강관리·웰빙", en: "Health care and wellbeing"}
+  pharma: {ko: "의약품·약학", en: "Medicines and pharmacy"}
+  mind_emotion: {ko: "감정·심리·상담", en: "Emotion, mind and counselling"}
+  people_body: {ko: "사람·얼굴·몸동작", en: "People, faces and body movement"}
+  sports: {ko: "스포츠·운동", en: "Sports and exercise"}
+  welfare_care: {ko: "아동·노인·돌봄", en: "Children, older adults and care"}
+  accessibility: {ko: "장애·접근성", en: "Disability and accessibility"}
+  korean_language: {ko: "한국어·국어", en: "Korean language"}
+  foreign_languages: {ko: "외국어·번역", en: "Foreign languages and translation"}
+  speech_voice: {ko: "음성·목소리", en: "Speech and voice"}
+  books_writing: {ko: "문학·출판·글쓰기", en: "Books, literature and writing"}
+  education: {ko: "교육·학습", en: "Education and learning"}
+  math: {ko: "수학", en: "Mathematics"}
+  science_research: {ko: "과학기술·학술연구", en: "Science and research"}
+  general_ai: {ko: "범용·일반 AI", en: "General-purpose AI"}
+  law: {ko: "법률", en: "Law"}
+  government: {ko: "행정·공공서비스", en: "Government and public services"}
+  patents_ip: {ko: "특허·지식재산", en: "Patents and intellectual property"}
+  documents_office: {ko: "문서·사무", en: "Documents and office work"}
+  social_media: {ko: "SNS·온라인 여론", en: "Social media and online talk"}
+  security_surveillance: {ko: "보안·CCTV·치안", en: "Security, CCTV and public safety"}
+  disaster_emergency: {ko: "재난·화재·응급", en: "Disasters, fire and emergencies"}
+  workplace_safety: {ko: "산업·작업장 안전", en: "Workplace safety"}
+  media_broadcast: {ko: "방송·영상 콘텐츠", en: "Broadcasting and media content"}
+  culture_heritage: {ko: "문화유산·역사", en: "Cultural heritage and history"}
+  music_performing: {ko: "음악·공연", en: "Music and performing arts"}
+  design_art: {ko: "미술·디자인", en: "Art and design"}
+  games_virtual: {ko: "게임·가상현실·3D", en: "Games, VR and 3D content"}
+  fashion_beauty: {ko: "패션·뷰티", en: "Fashion and beauty"}
+  tourism: {ko: "관광·여행", en: "Tourism and travel"}
+  food: {ko: "음식·식품", en: "Food"}
+  daily_life: {ko: "일상생활·가정", en: "Home and everyday life"}
+  business_commerce: {ko: "유통·쇼핑·고객서비스", en: "Retail, shopping and customer service"}
+  finance: {ko: "금융·보험·회계", en: "Finance, insurance and accounting"}
+  logistics: {ko: "물류·배송", en: "Logistics and delivery"}
+  manufacturing: {ko: "제조·품질검사", en: "Manufacturing and quality inspection"}
+  energy: {ko: "에너지·전력·배터리", en: "Energy, power and batteries"}
+  materials_chemistry: {ko: "소재·화학", en: "Materials and chemistry"}
+  construction_infra: {ko: "건설·시설물", en: "Construction and infrastructure"}
+  robotics: {ko: "로봇", en: "Robots"}
+  autonomous_driving: {ko: "자율주행·자동차", en: "Self-driving and cars"}
+  traffic_transport: {ko: "교통·도로·대중교통", en: "Traffic, roads and public transport"}
+  city_space: {ko: "도시·국토·공간정보", en: "Cities, land and spatial data"}
+  satellite_aerial: {ko: "위성·항공·드론", en: "Satellite, aerial and drone views"}
+  agriculture: {ko: "농업·작물·스마트팜", en: "Farming, crops and smart farms"}
+  livestock: {ko: "축산·양봉·곤충", en: "Livestock, bees and insect farming"}
+  pets_vet: {ko: "반려동물·수의", en: "Pets and veterinary care"}
+  ocean_fisheries: {ko: "해양·수산·선박", en: "Ocean, fisheries and ships"}
+  nature_ecology: {ko: "자연·생태·산림", en: "Nature, ecology and forests"}
+  environment: {ko: "환경·오염", en: "Environment and pollution"}
+  waste_recycling: {ko: "폐기물·재활용", en: "Waste and recycling"}
+  weather_climate: {ko: "날씨·기후·탄소", en: "Weather, climate and carbon"}

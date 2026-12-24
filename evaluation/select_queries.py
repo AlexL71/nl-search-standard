@@ -1,4 +1,4 @@
-"""Evaluation stage, E1 and E2: turn 781 candidate queries into the final set by the votes of five judges.
+"""Evaluation stage, E1 and E2: turn 741 candidate queries into the final set by the votes of the judges.
 
     python evaluation/select_queries.py            # check: the result equals evaluation/queries.csv
     python evaluation/select_queries.py --write    # rewrite evaluation/queries.csv
@@ -6,13 +6,13 @@
 Rules, fixed before the votes were read ("majority" = more than half of the judges who answered the item):
     everyday, sentence      majority O: keep. Majority X: drop. Otherwise the judges vote on the revised
                             versions they proposed; a version with a majority is used, else the query is dropped.
-    title_word              majority O: keep.
-    intro_word, manual_word the candidate word chosen by a majority is used, else the dataset is dropped.
+    title_word, intro_word, manual_word   majority O: keep. A tie is not a majority.
 An item needs answers from at least three judges. Prompts: evaluation/prompts.md.
-Agreement is Fleiss' kappa over the items that every judge answered.
+Five judges voted on the everyday expressions and sentences, four on the words (Nemotron did not respond then).
+Agreement is Fleiss' kappa over the items that every judge of that task answered.
 
 The votes of one judge, K-EXAONE, are not published (see README.md). Without them the script checks what
-the four published judges settle on their own: decisions that no fifth vote could change. The full
+the published judges settle on their own: decisions that the missing vote could not change. The full
 selection runs when the missing file is present at data/votes/k_exaone.jsonl.
 """
 from __future__ import annotations
@@ -27,6 +27,7 @@ HERE = Path(__file__).resolve().parent
 UNPUBLISHED = HERE.parent / "data" / "votes" / "k_exaone.jsonl"
 MIN_JUDGES = 3
 NONE = "없음"
+WORDS = ("title_word", "intro_word", "manual_word")
 
 
 def read_csv(name: str) -> list[dict]:
@@ -77,7 +78,7 @@ def select() -> tuple[list[dict], dict[str, tuple[int, int, float]]]:
 
     def finish(kind: str, n: int, kept: list[dict], table: list[list[str]]) -> None:
         final.extend({"type": kind, **k} for k in kept)
-        stats[kind] = (n, len(kept), fleiss_kappa([t for t in table if len(t) == len(votes)]))
+        stats[kind] = (n, len(kept), fleiss_kappa([t for t in table if len(t) == max(map(len, table))]))
 
     written = read_csv("candidates/written_queries.csv")
     for kind in ("everyday", "sentence"):
@@ -99,22 +100,12 @@ def select() -> tuple[list[dict], dict[str, tuple[int, int, float]]]:
                 kept.append({"query": query, "expected_id": i})
         finish(kind, len(written), kept, table)
 
-    words = read_csv("candidates/title_words.csv")
-    table = [[label(a.get("verdict")) for a in answers("title_words", w["word"])] for w in words]
-    finish("title_word", len(words), [{"query": w["word"], "expected_id": w["dataset_ids"]}
-                                      for w, t in zip(words, table) if majority(t) == "O"], table)
-
-    for kind in ("intro_word", "manual_word"):
-        items = read_csv(f"candidates/{kind}s.csv")
-        kept, table = [], []
-        for item in items:
-            choice = item["words"].split("|")
-            picks = [str(a.get("pick", "")).strip() for a in answers(f"{kind}s", item["dataset_id"])]
-            table.append([p if p in choice else NONE for p in picks])
-            word = majority(table[-1])
-            if word and word != NONE:
-                kept.append({"query": word, "expected_id": item["dataset_id"]})
-        finish(kind, len(items), kept, table)
+    words = read_csv("candidates/word_queries.csv")
+    for kind in WORDS:
+        items = [w for w in words if w["type"] == kind]
+        table = [[label(a.get("verdict")) for a in answers("word_queries", f"{kind}|{w['word']}")] for w in items]
+        finish(kind, len(items), [{"query": w["word"], "expected_id": w["dataset_ids"]}
+                                  for w, t in zip(items, table) if majority(t) == "O"], table)
     return final, stats
 
 
@@ -126,13 +117,20 @@ def settled(labels: list[str]) -> str | None:
     return best if count > (len(labels) + 1) / 2 else None
 
 
+def settled_word(labels: list[str]) -> bool | None:
+    """True: kept, False: dropped, whatever one more judge says. None: the missing vote decides."""
+    if len(labels) < MIN_JUDGES:
+        return None
+    o, half = labels.count("O"), (len(labels) + 1) / 2
+    return True if o > half else False if o + 1 <= half else None
+
+
 def check_published() -> dict[str, tuple[int, int, int]]:
     """{type: (candidates, settled by the published votes, settled but different from queries.csv)}"""
     votes = load_votes()
     answers = lambda task, key: [v[task, key] for v in votes.values() if (task, key) in v]   # noqa: E731
     final = {(q["type"], q["expected_id"], q["query"]) for q in read_csv("queries.csv")}
     ids = {(kind, i) for kind, i, _ in final}
-    words = {q for kind, _, q in final if kind == "title_word"}
     out = {}
 
     def count(kind: str, results: list[bool | None]) -> None:
@@ -147,19 +145,12 @@ def check_published() -> dict[str, tuple[int, int, int]]:
             res.append({"O": (kind, i, item[kind]) in final, "X": (kind, i) not in ids}.get(decision))
         count(kind, res)
 
-    res = []
-    for w in read_csv("candidates/title_words.csv"):
-        decision = settled([label(a.get("verdict")) for a in answers("title_words", w["word"])])
-        res.append(None if decision is None else (decision == "O") == (w["word"] in words))
-    count("title_word", res)
-
-    for kind in ("intro_word", "manual_word"):
+    words = read_csv("candidates/word_queries.csv")
+    for kind in WORDS:
         res = []
-        for item in read_csv(f"candidates/{kind}s.csv"):
-            i, choice = item["dataset_id"], item["words"].split("|")
-            picks = [str(a.get("pick", "")).strip() for a in answers(f"{kind}s", i)]
-            word = settled([p if p in choice else NONE for p in picks])
-            res.append(None if word is None else (kind, i) not in ids if word == NONE else (kind, i, word) in final)
+        for w in (w for w in words if w["type"] == kind):
+            keep = settled_word([label(a.get("verdict")) for a in answers("word_queries", f"{kind}|{w['word']}")])
+            res.append(None if keep is None else keep == ((kind, w["dataset_ids"], w["word"]) in final))
         count(kind, res)
     return out
 
@@ -170,13 +161,13 @@ def main() -> None:
     args = ap.parse_args()
     if not UNPUBLISHED.exists():
         if args.write:
-            raise SystemExit("--write needs the votes of all five judges")
+            raise SystemExit("--write needs the votes of all judges")
         checked = check_published()
         for kind, (n, fixed, wrong) in checked.items():
-            print(f"{kind:12} candidates {n:3}  settled by the four published judges {fixed:3}  different {wrong}")
+            print(f"{kind:12} candidates {n:3}  settled by the published judges {fixed:3}  different {wrong}")
         n, fixed, wrong = (sum(x) for x in zip(*checked.values()))
         print(f"{'total':12} candidates {n}  settled {fixed}  different {wrong}")
-        print("the other decisions also depend on the unpublished votes of the fifth judge")
+        print("the other decisions also depend on the unpublished votes of one judge")
         if wrong:
             raise SystemExit("a settled decision differs from evaluation/queries.csv")
         return

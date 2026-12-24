@@ -4,8 +4,9 @@
     python evaluation/evaluate.py --rankings my.jsonl         # the same report for your own rankings
 
 Needs only the standard library, no API key and no index. Measures:
-    title_word (several correct datasets)   Hit@1:  the first result is correct
-    all other types (one correct dataset)   Hit@10: the correct dataset is among the first ten
+    title_word         Hit@1:  the first result is correct
+    all other types    Hit@10: a correct dataset is among the first ten
+    A word query can have several correct datasets; one of them is enough.
     significance                            two-sided exact McNemar test on paired queries
 """
 from __future__ import annotations
@@ -22,7 +23,7 @@ TYPES = {"everyday": "일상어", "sentence": "문장", "title_word": "제목 �
 MAIN = {"aihub": "AI Hub 검색", "keyword": "키워드 검색", "vector": "벡터 검색", "proposed": "제안 모델"}
 ABLATION = {"proposed": "제안 모델", "fixed_weights": "단어 수에 따른 조정 없음", "without_manuals": "설명서 제외",
             "source_text_document": "메타데이터 문서를 원문 정보로 대체"}
-EXAMPLES = ["어린이 한국어 목소리 녹음", "농작물 밭 벌레 사진", "폐수", "작물보호제"]
+EXAMPLES = ["어린이 한국어 목소리 녹음", "농작물 밭 벌레 사진", "스트레칭", "궁서"]
 
 
 def read_csv(path: Path) -> list[dict]:
@@ -91,6 +92,8 @@ def report(res: Results) -> str:
 
     out += ["## 유의성 (McNemar 검정)", ""]
     rows = [(f"{TYPES[t]}: 제안 모델과 AI Hub 검색", mcnemar(res.hits("proposed", t), res.hits("aihub", t))) for t in TYPES]
+    rows += [(f"{TYPES[t]}: 제안 모델과 {MAIN[s]}", mcnemar(res.hits("proposed", t), res.hits(s, t)))
+             for t in ("title_word", "intro_word", "manual_word") for s in ("keyword", "vector")]
     rows += [(f"전체 질의: 제안 모델과 {MAIN[s]}", mcnemar(res.hits("proposed"), res.hits(s))) for s in ("aihub", "keyword", "vector")]
     out += table(["비교", "앞만 정답", "뒤만 정답", "p"], [[a, str(x), str(y), p_text(p)] for a, (x, y, p) in rows])
 
@@ -101,6 +104,9 @@ def report(res: Results) -> str:
     for s in ("without_manuals", "source_text_document"):
         a, b, p = mcnemar(res.hits("fixed_weights"), res.hits(s))
         out += [f"단어 수에 따른 조정이 없는 모델과 '{ABLATION[s]}'의 비교(전체 질의): 앞만 정답 {a}, 뒤만 정답 {b}, {p_text(p)}.", ""]
+
+    a, b, p = mcnemar(res.hits("fixed_weights", "manual_word"), res.hits("without_manuals", "manual_word"))
+    out += [f"같은 모델과 '{ABLATION['without_manuals']}'의 비교(설명서 단어): 앞만 정답 {a}, 뒤만 정답 {b}, {p_text(p)}.", ""]
 
     out += ["## 정답 순위 예시 (논문 표 2)", ""]
     want = {r["query"]: set(r["expected_id"].split("|")) for r in res.queries}
@@ -114,9 +120,9 @@ def report(res: Results) -> str:
     out += [f"AI Hub 결과에서 수집 이후 공개된 데이터셋을 제외하면 가장 크게 바뀌는 값은 {max(abs(x - y) for x, y in zip(a, b)) * 100:.1f}%p이다.", ""]
     dev = read_csv(HERE / "development/word_count_rule.csv")
     used = {r["query"] for r in dev} | {r["expected_id"] for r in dev}
-    rows = [r for r in res.queries if r["type"] == "title_word" or not {r["query"], r["expected_id"]} & used]
+    rows = [r for r in res.queries if r["type"] == "title_word" or not {r["query"], *r["expected_id"].split("|")} & used]
     gone = {TYPES[t]: n[t] - len(res.hits("proposed", t, rows=rows)) for t in TYPES}
-    out += ["개발용 질의와 단어나 데이터셋이 겹치는 질의(" + ", ".join(f"{k} {v}개" for k, v in gone.items() if v) + ")를 제외한 평균: "
+    out += ["개발용 질의와 단어나 정답 데이터셋이 겹치는 질의(" + ", ".join(f"{k} {v}개" for k, v in gone.items() if v) + ")를 제외한 평균: "
             + ", ".join(f"{name} {res.rates(s, rows=rows)[-1]:.0%}" for s, name in MAIN.items()) + ".", ""]
     return "\n".join(out)
 

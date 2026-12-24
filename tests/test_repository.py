@@ -16,7 +16,7 @@ def test_published_votes_agree_with_the_queries(monkeypatch):
     monkeypatch.setattr(select_queries, "UNPUBLISHED", ROOT / "data/votes/absent.jsonl")
     assert len(select_queries.load_votes()) == 4
     n, settled, wrong = (sum(x) for x in zip(*select_queries.check_published().values()))
-    assert (n, settled, wrong) == (781, 692, 0)
+    assert (n, settled, wrong) == (741, 632, 0)
 
 
 @pytest.mark.skipif(not select_queries.UNPUBLISHED.exists(), reason="the votes of one judge are not published")
@@ -24,17 +24,22 @@ def test_all_votes_give_the_published_queries():
     final, stats = select_queries.select()
     assert final == select_queries.read_csv("queries.csv")
     assert {k: (n, kept, round(kappa, 2)) for k, (n, kept, kappa) in stats.items()} == {
-        "everyday": (150, 148, 0.12), "sentence": (150, 147, 0.46), "title_word": (212, 122, 0.72),
-        "intro_word": (149, 78, 0.55), "manual_word": (120, 19, 0.36)}
+        "everyday": (150, 148, 0.12), "sentence": (150, 147, 0.46), "title_word": (133, 120, 0.38),
+        "intro_word": (134, 116, 0.35), "manual_word": (174, 103, 0.28)}
 
 
 def test_rankings_give_the_paper_table():
     res = evaluate.Results(ROOT / "evaluation/results/rankings.jsonl")
     table = {s: [f"{x:.0%}" for x in res.rates(s)] for s in evaluate.MAIN}
-    assert table == {"aihub": ["14%", "0%", "15%", "100%", "5%", "27%"],
-                     "keyword": ["93%", "86%", "90%", "96%", "89%", "91%"],
-                     "vector": ["99%", "100%", "84%", "83%", "58%", "85%"],
-                     "proposed": ["99%", "100%", "96%", "100%", "74%", "94%"]}
+    assert table == {"aihub": ["14%", "0%", "27%", "93%", "48%", "36%"],
+                     "keyword": ["93%", "86%", "95%", "97%", "92%", "93%"],
+                     "vector": ["99%", "100%", "87%", "90%", "75%", "90%"],
+                     "proposed": ["99%", "100%", "92%", "96%", "89%", "95%"]}
+
+
+def test_a_tie_drops_a_word_and_the_missing_vote_can_decide():
+    assert select_queries.majority(["O", "O", "X", "X"]) is None
+    assert [select_queries.settled_word(list(v)) for v in ("OOO", "OOX", "OXX", "XXX")] == [True, None, False, False]
 
 
 def test_mcnemar_exact():

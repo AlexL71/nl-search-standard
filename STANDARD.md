@@ -5,7 +5,7 @@
 | 단계 | 번호 | 요구사항 | 구분 | 확인할 파일 |
 |---|---|---|---|---|
 | 메타데이터 | M1 | 필수 항목으로 모든 데이터셋을 기술한다 | 필수 | `metadata/schema.json` |
-| | M2 | 수치는 원문에서 추출하고 LLM 생성 글과 구분한다 | 필수 | `metadata/schema.json`의 `x-method` |
+| | M2 | 수치는 원문에서 추출하고 생성한 글과 구분한다 | 필수 | `metadata/schema.json`의 `x-method` |
 | | M3 | 원문마다 다른 내용은 불확실성 항목에 기록한다 | 필수 | `metadata/examples/74.json`의 `uncertainty` |
 | | M4 | 여러 주제와 태스크, 클래스 예시를 추가한다 | 권장 | `config/subjects.yaml`, `config/tasks.yaml` |
 | 처리 | P1 | 메타데이터 문서와 원문을 함께 색인한다 | 필수 | `search_model/documents.py`, `search_model/index.py` |
